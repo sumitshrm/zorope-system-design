@@ -474,6 +474,8 @@ stateDiagram-v2
 
 ## D4. LOS to LMS handover
 
+> Changed by decision 0010: LMS creates the loan together with the confirmed payout.
+
 ```mermaid
 sequenceDiagram
   participant LOS
