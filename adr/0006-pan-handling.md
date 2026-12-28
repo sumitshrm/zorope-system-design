@@ -9,6 +9,11 @@ value.
 
 **Consequences**
 
+- Finding, storing and verifying a PAN has its own consent, `PAN_LOOKUP`, because the
+  profile notice covers only name and email.
+- An application stays tied to the PAN it was checked with, even if the borrower
+  enters another one later.
+- Paid PAN calls are limited to five a day per customer.
 - Platform checks consent at the same moment it makes a paid check.
 - A PAN confirmed by one account is refused on another. Operations needs a way to help
   someone who changed their mobile number.
